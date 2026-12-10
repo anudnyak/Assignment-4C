@@ -83,8 +83,100 @@
       </div>
     </nav>
 
-    <h1 class="py-10 text-center font-heading text-4xl font-bold text-forest">
-      Anudnya Kondhalkar
-    </h1>
+    <!-- Main content -->
+    <main>
+      <!-- Hero section -->
+      <section
+        class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-12 md:grid-cols-2 lg:gap-20 lg:py-16"
+        aria-labelledby="hero-heading"
+      >
+        <!-- Hero introduction -->
+        <div class="min-w-0 md:order-2">
+          <p
+            class="mb-3 font-heading text-2xl font-semibold italic text-gold-dark"
+          >
+            Hello, I'm
+          </p>
+
+          <h1
+            id="hero-heading"
+            class="font-heading text-4xl font-semibold leading-[1.05] text-forest sm:text-5xl lg:text-6xl xl:text-7xl"
+          >
+            Anudnya<br />
+            Kondhalkar
+          </h1>
+
+          <!-- Decorative gold line -->
+          <div class="my-6 h-0.5 w-16 bg-gold" aria-hidden="true"></div>
+
+          <p class="max-w-md text-xl font-bold leading-snug text-charcoal">
+            Communication Design &amp; Development Student
+          </p>
+
+          <p class="mt-4 max-w-lg leading-relaxed text-muted">
+            I design and build digital experiences that are beautiful, clear,
+            and made to work in the real world.
+          </p>
+
+          <!-- Call-to-action buttons -->
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a
+              href="resume.html"
+              class="inline-flex min-h-12 items-center justify-center rounded-full bg-forest px-7 py-3 font-semibold text-white transition-colors hover:bg-forest-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+            >
+              View Resume
+            </a>
+
+            <a
+              href="projects.html"
+              class="inline-flex min-h-12 items-center justify-center rounded-full border border-forest px-7 py-3 font-semibold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+            >
+              Explore My Work
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero photograph -->
+        <div class="mx-auto w-full max-w-lg md:order-1">
+          <div class="relative pb-5 pr-5">
+            <!-- Offset gold frame -->
+            <div
+              class="absolute inset-0 left-5 top-5 border border-gold"
+              aria-hidden="true"
+            ></div>
+
+            <!-- Personal photograph -->
+            <img
+              src="images/anudnya-banner.png"
+              alt="Anudnya Kondhalkar standing in a sunlit field"
+              class="relative aspect-[4/3] w-full object-cover"
+            />
+
+            <!-- Personal brand badge -->
+            <div
+              class="absolute right-0 bottom-8 bg-forest px-5 py-4 text-center shadow-lg sm:px-7"
+            >
+              <p
+                class="text-xs font-bold uppercase tracking-widest text-gold-light"
+              >
+                Where Pixels
+              </p>
+
+              <p
+                class="mt-1 font-heading text-2xl font-semibold italic text-ivory"
+              >
+                Meet Code
+              </p>
+            </div>
+          </div>
+
+          <p
+            class="mt-5 text-xs font-bold uppercase leading-relaxed tracking-widest text-gold-dark"
+          >
+            Designer · Developer · Learner
+          </p>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
