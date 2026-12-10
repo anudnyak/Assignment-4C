@@ -1,12 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap");
+
 @import "tailwindcss";
 
 @theme {
   /* Brand colours */
   --color-forest: #193b36;
+  --color-forest-light: #224a44;
   --color-ivory: #f8f6f0;
+  --color-paper: #fffefb;
   --color-gold: #896432;
+  --color-gold-dark: #6e4e1f;
+  --color-gold-light: #dac39c;
   --color-charcoal: #262626;
+  --color-muted: #5f5f5a;
 
   /* Typography */
-  --font-heading: Georgia, "Times New Roman", serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", Arial, sans-serif;
 }
