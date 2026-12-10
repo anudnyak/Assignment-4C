@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/anudnyak/Assignment-4C/issues"
   },
-  "homepage": "https://github.com/anudnyak/Assignment-4C#readme"
+  "homepage": "https://github.com/anudnyak/Assignment-4C#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
 }
