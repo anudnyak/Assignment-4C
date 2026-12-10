@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+  --color-forest: #193b36;
+  --color-ivory: #f8f6f0;
+  --color-gold: #896432;
+  --color-charcoal: #262626;
+
+  /* Typography */
+  --font-heading: Georgia, "Times New Roman", serif;
+}
