@@ -660,6 +660,12 @@
   .border-ivory {
     border-color: var(--color-ivory);
   }
+  .border-ivory\/30 {
+    border-color: color-mix(in srgb, #f8f6f0 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-ivory) 30%, transparent);
+    }
+  }
   .bg-\[\#49021F\] {
     background-color: #49021F;
   }
@@ -674,6 +680,9 @@
   }
   .bg-forest {
     background-color: var(--color-forest);
+  }
+  .bg-forest-light {
+    background-color: var(--color-forest-light);
   }
   .bg-forest\/5 {
     background-color: color-mix(in srgb, #193b36 5%, transparent);
@@ -892,6 +901,9 @@
   .tracking-widest {
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
+  }
+  .break-all {
+    word-break: break-all;
   }
   .text-\[\#FF3366\] {
     color: #FF3366;
@@ -1161,6 +1173,9 @@
         border-color: color-mix(in oklab, var(--color-gold) 40%, transparent);
       }
     }
+    .sm\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
     .sm\:px-7 {
       padding-inline: calc(var(--spacing) * 7);
     }
@@ -1246,6 +1261,9 @@
     .lg\:grid-cols-\[1\.2fr_1fr\] {
       grid-template-columns: 1.2fr 1fr;
     }
+    .lg\:grid-cols-\[1fr_1\.4fr\] {
+      grid-template-columns: 1fr 1.4fr;
+    }
     .lg\:grid-cols-\[1fr_1\.5fr\] {
       grid-template-columns: 1fr 1.5fr;
     }
@@ -1302,6 +1320,14 @@
     @supports (color: color-mix(in lab, red, red)) {
       .lg\:border-gold\/50 {
         border-color: color-mix(in oklab, var(--color-gold) 50%, transparent);
+      }
+    }
+    .lg\:border-ivory\/30 {
+      border-color: color-mix(in srgb, #f8f6f0 30%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .lg\:border-ivory\/30 {
+        border-color: color-mix(in oklab, var(--color-ivory) 30%, transparent);
       }
     }
     .lg\:p-6 {
