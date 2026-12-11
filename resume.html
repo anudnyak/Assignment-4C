@@ -592,6 +592,142 @@
       </section>
 
       <!-- Let's connect section -->
+      <section
+        class="relative overflow-hidden bg-forest px-6 py-10 text-ivory lg:py-12"
+        aria-labelledby="connect-heading"
+      >
+        <!-- Decorative botanical accents -->
+        <svg
+          viewBox="0 0 240 250"
+          class="pointer-events-none absolute -top-4 left-0 hidden w-44 opacity-60 xl:block 2xl:w-56"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="botanical-leaf" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#DAC39C" />
+              <stop offset="100%" stop-color="#72876A" />
+            </linearGradient>
+
+            <g id="botanical-branch">
+              <!-- Main stem -->
+              <path
+                d="M8 0 Q35 75 110 125 T180 235"
+                fill="none"
+                stroke="#DAC39C"
+                stroke-width="1.5"
+              />
+
+              <!-- Leaves -->
+              <g
+                fill="url(#botanical-leaf)"
+                stroke="#DAC39C"
+                stroke-width="0.7"
+              >
+                <path d="M32 48 Q52 4 105 12 Q86 48 32 48Z" />
+                <path d="M43 70 Q-5 57 8 115 Q39 108 43 70Z" />
+                <path d="M65 94 Q106 43 157 60 Q128 103 65 94Z" />
+                <path d="M89 115 Q31 96 40 157 Q83 154 89 115Z" />
+                <path d="M113 137 Q154 91 205 116 Q169 153 113 137Z" />
+                <path d="M139 168 Q80 139 82 205 Q123 203 139 168Z" />
+                <path d="M157 191 Q194 156 237 190 Q198 217 157 191Z" />
+                <path d="M175 225 Q131 196 132 247 Q164 249 175 225Z" />
+              </g>
+
+              <!-- Leaf veins -->
+              <g fill="none" stroke="#DAC39C" stroke-width="0.7">
+                <path d="M32 48 91 20" />
+                <path d="M43 70 14 105" />
+                <path d="M65 94 143 67" />
+                <path d="M89 115 47 147" />
+                <path d="M113 137 190 120" />
+                <path d="M139 168 91 194" />
+                <path d="M157 191 224 190" />
+                <path d="M175 225 140 240" />
+              </g>
+            </g>
+          </defs>
+
+          <use href="#botanical-branch" />
+        </svg>
+
+        <!-- Mirrored botanical accent -->
+        <svg
+          viewBox="0 0 240 250"
+          class="pointer-events-none absolute right-0 -bottom-4 hidden w-44 rotate-180 opacity-60 xl:block 2xl:w-56"
+          aria-hidden="true"
+        >
+          <use href="#botanical-branch" />
+        </svg>
+
+        <!-- Contact section content -->
+        <div class="relative z-10 mx-auto max-w-5xl text-center xl:px-16">
+          <p
+            class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-gold-light"
+          >
+            Let's Connect
+          </p>
+
+          <h2
+            id="connect-heading"
+            class="font-heading text-3xl font-semibold leading-tight sm:text-4xl"
+          >
+            Good things begin with a conversation.
+          </h2>
+
+          <p class="mt-3 leading-relaxed text-ivory/90">
+            Interested in my work or connecting professionally?
+          </p>
+
+          <!-- Contact buttons -->
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
+            <!-- Contact page -->
+            <a
+              href="contact.html"
+              class="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-ivory bg-ivory px-7 py-3 font-semibold text-forest transition-colors hover:border-gold-light hover:bg-gold-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-light motion-reduce:transition-none"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="size-5"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m2 6 10 7 10-7" />
+              </svg>
+
+              Get in Touch
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/anudnya-kondhalkar-082a2217/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-ivory px-7 py-3 font-semibold text-ivory transition-colors hover:bg-ivory hover:text-forest focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-light motion-reduce:transition-none"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                class="size-5"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3ZM6.5 7.7A1.7 1.7 0 1 1 6.5 4.3a1.7 1.7 0 0 1 0 3.4ZM19 19h-3v-5c0-1.2-.4-2-1.5-2S13 12.8 13 14v5h-3V9h3v1.3c.6-.9 1.5-1.5 2.7-1.5 2.3 0 3.3 1.5 3.3 4.2Z"
+                />
+              </svg>
+
+              LinkedIn
+              <span aria-hidden="true">↗</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Site footer -->
