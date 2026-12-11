@@ -1,0 +1,73 @@
+/* CLIPPING ANIMATION
+------------------------------------*/
+
+.clip-shape {
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+@keyframes shape-morph {
+  from {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  }
+
+  to {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+}
+
+/* FILTER ANIMATION
+------------------------------------*/
+
+@keyframes filter-float {
+  from {
+    transform: translateY(1rem);
+    filter: blur(0) brightness(1);
+  }
+
+  to {
+    transform: translateY(-1rem);
+    filter: blur(0.25rem) brightness(1.2);
+  }
+}
+
+/* BLEND MODE ANIMATION
+------------------------------------*/
+
+.blend-green {
+  transform: translateX(-20%);
+}
+
+.blend-beige {
+  transform: translateX(20%);
+}
+
+@keyframes blend-cross {
+  from {
+    transform: translateX(-25%);
+  }
+
+  to {
+    transform: translateX(25%);
+  }
+}
+
+/* ANIMATION AND REDUCED MOTION
+------------------------------------*/
+
+@media (prefers-reduced-motion: no-preference) {
+  .clip-shape {
+    animation: shape-morph 3s ease-in-out infinite alternate;
+  }
+
+  .filter-shape {
+    animation: filter-float 3s ease-in-out infinite alternate;
+  }
+
+  .blend-green {
+    animation: blend-cross 4s ease-in-out infinite alternate;
+  }
+
+  .blend-beige {
+    animation: blend-cross 4s ease-in-out infinite alternate-reverse;
+  }
+}

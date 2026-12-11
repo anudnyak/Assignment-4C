@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Animation Showcase | Anudnya Kondhalkar</title>
     <link rel="stylesheet" href="css/output.css" />
+    <link rel="stylesheet" href="css/animations.css" />
   </head>
 
   <body class="bg-ivory text-charcoal font-sans">
@@ -91,10 +92,198 @@
     <!-- Main content -->
     <main>
       <!-- Animation showcase introduction -->
+      <section
+        class="mx-auto max-w-7xl px-6 py-8 text-center lg:py-10"
+        aria-labelledby="animation-heading"
+      >
+        <p
+          class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-gold-dark"
+        >
+          Creative Coding
+        </p>
+
+        <h1
+          id="animation-heading"
+          class="font-heading text-4xl font-semibold leading-tight text-forest sm:text-5xl lg:text-6xl"
+        >
+          CSS Animation Showcase
+        </h1>
+
+        <div class="mx-auto my-5 h-0.5 w-16 bg-gold" aria-hidden="true"></div>
+
+        <p class="mx-auto max-w-2xl leading-relaxed text-muted">
+          Exploring movement, shapes and visual effects through creative CSS
+          techniques.
+        </p>
+      </section>
 
       <!-- CSS animation demonstrations -->
+      <section
+        class="bg-forest py-8 text-ivory lg:py-10"
+        aria-labelledby="demonstrations-heading"
+      >
+        <div class="mx-auto max-w-7xl px-6">
+          <p
+            class="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-light"
+          >
+            Exploring Advanced CSS
+          </p>
+
+          <h2
+            id="demonstrations-heading"
+            class="font-heading text-3xl font-semibold sm:text-4xl"
+          >
+            Bringing shapes to life
+          </h2>
+
+          <div class="mt-6 grid gap-5 md:grid-cols-3">
+            <!-- Clipping animation -->
+            <article
+              class="flex min-w-0 flex-col rounded-xl border border-ivory/30 bg-forest-light p-4 shadow-sm sm:p-5"
+            >
+              <div
+                class="relative isolate grid h-60 place-items-center overflow-hidden rounded-lg bg-ivory"
+                aria-hidden="true"
+              >
+                <div
+                  class="clip-shape aspect-square w-3/5 max-w-36 bg-forest"
+                ></div>
+              </div>
+
+              <div class="pt-5">
+                <p
+                  class="text-xs font-bold uppercase tracking-wider text-gold-light"
+                >
+                  01 — Shape Transformation
+                </p>
+
+                <h3 class="mt-2 font-heading text-2xl font-semibold">
+                  Clipping
+                </h3>
+
+                <p class="mt-3 leading-relaxed text-ivory/90">
+                  A geometric shape transforms from a diamond into a square
+                  using animated CSS clip-path polygon values.
+                </p>
+
+                <p
+                  class="mt-4 inline-block rounded-full border border-ivory/30 px-3 py-1 text-xs text-gold-light"
+                >
+                  clip-path · Keyframes
+                </p>
+              </div>
+            </article>
+
+            <!-- Filter animation -->
+            <article
+              class="flex min-w-0 flex-col rounded-xl border border-ivory/30 bg-forest-light p-4 shadow-sm sm:p-5"
+            >
+              <div
+                class="relative isolate grid h-60 place-items-center overflow-hidden rounded-lg bg-ivory"
+                aria-hidden="true"
+              >
+                <div
+                  class="filter-shape aspect-square w-[55%] max-w-32 rounded-full bg-gold-light"
+                ></div>
+              </div>
+
+              <div class="pt-5">
+                <p
+                  class="text-xs font-bold uppercase tracking-wider text-gold-light"
+                >
+                  02 — Visual Effects
+                </p>
+
+                <h3 class="mt-2 font-heading text-2xl font-semibold">
+                  Filters
+                </h3>
+
+                <p class="mt-3 leading-relaxed text-ivory/90">
+                  A circular shape moves vertically while gradually changing its
+                  blur and brightness through CSS filter effects.
+                </p>
+
+                <p
+                  class="mt-4 inline-block rounded-full border border-ivory/30 px-3 py-1 text-xs text-gold-light"
+                >
+                  filter · Transform · Keyframes
+                </p>
+              </div>
+            </article>
+
+            <!-- Blend mode animation -->
+            <article
+              class="flex min-w-0 flex-col rounded-xl border border-ivory/30 bg-forest-light p-4 shadow-sm sm:p-5"
+            >
+              <div
+                class="relative isolate grid h-60 place-items-center overflow-hidden rounded-lg bg-ivory"
+                aria-hidden="true"
+              >
+                <div
+                  class="blend-green col-start-1 row-start-1 aspect-square w-1/2 max-w-28 rounded-full bg-forest mix-blend-multiply"
+                ></div>
+
+                <div
+                  class="blend-beige col-start-1 row-start-1 aspect-square w-1/2 max-w-28 rounded-full bg-gold-light mix-blend-multiply"
+                ></div>
+              </div>
+
+              <div class="pt-5">
+                <p
+                  class="text-xs font-bold uppercase tracking-wider text-gold-light"
+                >
+                  03 — Colour Interaction
+                </p>
+
+                <h3 class="mt-2 font-heading text-2xl font-semibold">
+                  Blend Modes
+                </h3>
+
+                <p class="mt-3 leading-relaxed text-ivory/90">
+                  Two overlapping circles move in opposite directions, creating
+                  colour interactions through the multiply blend mode.
+                </p>
+
+                <p
+                  class="mt-4 inline-block rounded-full border border-ivory/30 px-3 py-1 text-xs text-gold-light"
+                >
+                  mix-blend-mode · Keyframes
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Reduced motion information -->
+          <p class="mt-6 text-center text-sm text-ivory/90">
+            Animations respect your device's reduced-motion preferences.
+          </p>
+        </div>
+      </section>
 
       <!-- Back to projects section -->
+      <section
+        class="mx-auto max-w-7xl px-6 py-8 text-center lg:py-10"
+        aria-labelledby="more-projects-heading"
+      >
+        <h2
+          id="more-projects-heading"
+          class="font-heading text-2xl font-semibold text-forest sm:text-3xl"
+        >
+          More creative explorations.
+        </h2>
+
+        <p class="mt-3 leading-relaxed text-muted">
+          Discover more of my design and web development projects.
+        </p>
+
+        <a
+          href="projects.html#css-animations"
+          class="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-forest px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-forest-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+        >
+          <span aria-hidden="true">←</span>
+          Back to Projects
+        </a>
+      </section>
     </main>
 
     <!-- Site footer -->
