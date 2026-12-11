@@ -11,6 +11,7 @@
     --spacing: 0.25rem;
     --container-md: 28rem;
     --container-lg: 32rem;
+    --container-2xl: 42rem;
     --container-5xl: 64rem;
     --container-7xl: 80rem;
     --text-xs: 0.75rem;
@@ -258,6 +259,9 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .my-5 {
+    margin-block: calc(var(--spacing) * 5);
+  }
   .my-6 {
     margin-block: calc(var(--spacing) * 6);
   }
@@ -381,6 +385,9 @@
   .w-full {
     width: 100%;
   }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
   .max-w-5xl {
     max-width: var(--container-5xl);
   }
@@ -464,6 +471,11 @@
   }
   .gap-12 {
     gap: calc(var(--spacing) * 12);
+  }
+  :where(.space-y-3 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
   }
   .gap-x-2 {
     column-gap: calc(var(--spacing) * 2);
@@ -656,6 +668,9 @@
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
   }
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
@@ -1044,6 +1059,9 @@
     .lg\:grid-cols-\[0\.9fr_1\.1fr_2fr\] {
       grid-template-columns: 0.9fr 1.1fr 2fr;
     }
+    .lg\:grid-cols-\[1fr_1\.5fr\] {
+      grid-template-columns: 1fr 1.5fr;
+    }
     .lg\:grid-cols-\[1fr_1fr_1\.8fr\] {
       grid-template-columns: 1fr 1fr 1.8fr;
     }
@@ -1062,6 +1080,9 @@
     .lg\:gap-8 {
       gap: calc(var(--spacing) * 8);
     }
+    .lg\:gap-12 {
+      gap: calc(var(--spacing) * 12);
+    }
     .lg\:gap-20 {
       gap: calc(var(--spacing) * 20);
     }
@@ -1079,6 +1100,14 @@
     }
     .lg\:border-gold {
       border-color: var(--color-gold);
+    }
+    .lg\:border-gold-light\/60 {
+      border-color: color-mix(in srgb, #dac39c 60%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .lg\:border-gold-light\/60 {
+        border-color: color-mix(in oklab, var(--color-gold-light) 60%, transparent);
+      }
     }
     .lg\:p-8 {
       padding: calc(var(--spacing) * 8);
@@ -1182,6 +1211,11 @@
 @property --tw-skew-y {
   syntax: "*";
   inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
 }
 @property --tw-border-style {
   syntax: "*";
@@ -1301,6 +1335,7 @@
       --tw-rotate-z: initial;
       --tw-skew-x: initial;
       --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
