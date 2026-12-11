@@ -392,6 +392,9 @@
   .h-auto {
     height: auto;
   }
+  .h-full {
+    height: 100%;
+  }
   .max-h-56 {
     max-height: calc(var(--spacing) * 56);
   }
@@ -1063,6 +1066,9 @@
   .focus-visible\:outline-2:focus-visible {
     outline-style: var(--tw-outline-style);
     outline-width: 2px;
+  }
+  .focus-visible\:-outline-offset-4:focus-visible {
+    outline-offset: calc(4px * -1);
   }
   .focus-visible\:outline-offset-4:focus-visible {
     outline-offset: 4px;
