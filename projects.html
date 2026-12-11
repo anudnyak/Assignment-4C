@@ -92,6 +92,135 @@
     <!-- Main content -->
     <main>
       <!-- Projects introduction -->
+      <section
+        class="relative overflow-hidden px-6 py-8 text-center lg:py-10"
+        aria-labelledby="projects-heading"
+      >
+        <!-- Decorative botanical accents -->
+        <svg
+          viewBox="0 0 240 250"
+          class="pointer-events-none absolute -top-4 left-0 hidden w-44 opacity-75 xl:block 2xl:w-56"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient
+              id="hero-botanical-leaf"
+              x1="0"
+              y1="0"
+              x2="1"
+              y2="1"
+            >
+              <stop offset="0%" stop-color="#72876A" />
+              <stop offset="100%" stop-color="#596B4D" />
+            </linearGradient>
+
+            <g id="hero-botanical-branch">
+              <!-- Main stem -->
+              <path
+                d="M8 0 Q35 75 110 125 T180 235"
+                fill="none"
+                stroke="#896432"
+                stroke-width="1.5"
+              />
+
+              <!-- Leaves -->
+              <g
+                fill="url(#hero-botanical-leaf)"
+                stroke="#896432"
+                stroke-width="0.7"
+              >
+                <path d="M32 48 Q52 4 105 12 Q86 48 32 48Z" />
+                <path d="M43 70 Q-5 57 8 115 Q39 108 43 70Z" />
+                <path d="M65 94 Q106 43 157 60 Q128 103 65 94Z" />
+                <path d="M89 115 Q31 96 40 157 Q83 154 89 115Z" />
+                <path d="M113 137 Q154 91 205 116 Q169 153 113 137Z" />
+                <path d="M139 168 Q80 139 82 205 Q123 203 139 168Z" />
+                <path d="M157 191 Q194 156 237 190 Q198 217 157 191Z" />
+                <path d="M175 225 Q131 196 132 247 Q164 249 175 225Z" />
+              </g>
+
+              <!-- Leaf veins -->
+              <g fill="none" stroke="#896432" stroke-width="0.7">
+                <path d="M32 48 91 20" />
+                <path d="M43 70 14 105" />
+                <path d="M65 94 143 67" />
+                <path d="M89 115 47 147" />
+                <path d="M113 137 190 120" />
+                <path d="M139 168 91 194" />
+                <path d="M157 191 224 190" />
+                <path d="M175 225 140 240" />
+              </g>
+            </g>
+          </defs>
+
+          <use href="#hero-botanical-branch" />
+        </svg>
+
+        <!-- Mirrored botanical accent -->
+        <svg
+          viewBox="0 0 240 250"
+          class="pointer-events-none absolute top-4 right-0 hidden w-44 -scale-x-100 opacity-75 xl:block 2xl:w-56"
+          aria-hidden="true"
+        >
+          <use href="#hero-botanical-branch" />
+        </svg>
+
+        <div class="relative z-10 mx-auto max-w-7xl">
+          <!-- Section label -->
+          <p
+            class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-gold-dark"
+          >
+            My Creative Portfolio
+          </p>
+
+          <!-- Main heading -->
+          <h1
+            id="projects-heading"
+            class="font-heading text-4xl font-semibold leading-tight text-forest sm:text-5xl lg:text-6xl"
+          >
+            Where ideas become experiences.
+          </h1>
+
+          <!-- Decorative gold line -->
+          <div class="mx-auto my-5 h-0.5 w-16 bg-gold" aria-hidden="true"></div>
+
+          <!-- Introduction -->
+          <p class="mx-auto max-w-2xl leading-relaxed text-muted">
+            A collection of my work across design, technology and creative
+            coding.
+          </p>
+
+          <!-- Project category navigation -->
+          <nav
+            aria-label="Project categories"
+            class="mt-6 flex flex-wrap items-center justify-center gap-3"
+          >
+            <a
+              href="#visual-design"
+              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-forest px-6 py-2.5 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+            >
+              Visual Design
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a
+              href="#ux-ui-design"
+              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-forest px-6 py-2.5 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+            >
+              UX/UI Design
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a
+              href="#web-development"
+              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-forest px-6 py-2.5 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+            >
+              Web Development
+              <span aria-hidden="true">↓</span>
+            </a>
+          </nav>
+        </div>
+      </section>
 
       <!-- Visual design section -->
 
