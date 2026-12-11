@@ -96,95 +96,157 @@
     <!-- Main content -->
     <main>
       <!-- Hero section -->
-      <section
-        class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-8 md:grid-cols-2 lg:gap-20 lg:py-10"
-        aria-labelledby="hero-heading"
-      >
-        <!-- Hero introduction -->
-        <div class="min-w-0 md:order-2">
-          <p
-            class="mb-3 font-heading text-2xl font-semibold italic text-gold-dark"
-          >
-            Hello, I'm
-          </p>
-
-          <h1
-            id="hero-heading"
-            class="font-heading text-4xl font-semibold leading-[1.05] text-forest sm:text-5xl lg:text-6xl xl:text-7xl"
-          >
-            Anudnya<br />
-            Kondhalkar
-          </h1>
-
-          <!-- Decorative gold line -->
-          <div class="my-6 h-0.5 w-16 bg-gold" aria-hidden="true"></div>
-
-          <p class="max-w-md text-xl font-bold leading-snug text-charcoal">
-            Communication Design &amp; Development Student
-          </p>
-
-          <p class="mt-4 max-w-lg leading-relaxed text-muted">
-            I design and build digital experiences that are beautiful, clear,
-            and made to work in the real world.
-          </p>
-
-          <!-- Call-to-action buttons -->
-          <div class="mt-8 flex flex-wrap gap-4">
-            <a
-              href="resume.html"
-              class="inline-flex min-h-12 items-center justify-center rounded-full bg-forest px-7 py-3 font-semibold text-white transition-colors hover:bg-forest-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+      <section class="relative overflow-hidden" aria-labelledby="hero-heading">
+        <!-- Decorative botanical accent -->
+        <svg
+          viewBox="0 0 240 250"
+          class="pointer-events-none absolute top-4 right-0 hidden w-48 -scale-x-100 opacity-75 xl:block 2xl:w-64"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient
+              id="hero-botanical-leaf"
+              x1="0"
+              y1="0"
+              x2="1"
+              y2="1"
             >
-              View Resume
-            </a>
+              <stop offset="0%" stop-color="#72876A" />
+              <stop offset="100%" stop-color="#596B4D" />
+            </linearGradient>
 
-            <a
-              href="projects.html"
-              class="inline-flex min-h-12 items-center justify-center rounded-full border border-forest px-7 py-3 font-semibold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
-            >
-              Explore My Work
-            </a>
-          </div>
-        </div>
+            <g id="hero-botanical-branch">
+              <!-- Main stem -->
+              <path
+                d="M8 0 Q35 75 110 125 T180 235"
+                fill="none"
+                stroke="#896432"
+                stroke-width="1.5"
+              />
 
-        <!-- Hero photograph -->
-        <div class="mx-auto w-full max-w-lg md:order-1">
-          <div class="relative pb-5 pr-5">
-            <!-- Offset gold frame -->
-            <div
-              class="absolute inset-0 left-5 top-5 border border-gold"
-              aria-hidden="true"
-            ></div>
-
-            <!-- Personal photograph -->
-            <img
-              src="images/anudnya-banner.png"
-              alt="Anudnya Kondhalkar standing in a sunlit field"
-              class="relative aspect-[4/3] w-full object-cover"
-            />
-
-            <!-- Personal brand badge -->
-            <div
-              class="absolute right-0 bottom-8 bg-forest px-5 py-4 text-center shadow-lg sm:px-7"
-            >
-              <p
-                class="text-xs font-bold uppercase tracking-widest text-gold-light"
+              <!-- Leaves -->
+              <g
+                fill="url(#hero-botanical-leaf)"
+                stroke="#896432"
+                stroke-width="0.7"
               >
-                Where Pixels
-              </p>
+                <path d="M32 48 Q52 4 105 12 Q86 48 32 48Z" />
+                <path d="M43 70 Q-5 57 8 115 Q39 108 43 70Z" />
+                <path d="M65 94 Q106 43 157 60 Q128 103 65 94Z" />
+                <path d="M89 115 Q31 96 40 157 Q83 154 89 115Z" />
+                <path d="M113 137 Q154 91 205 116 Q169 153 113 137Z" />
+                <path d="M139 168 Q80 139 82 205 Q123 203 139 168Z" />
+                <path d="M157 191 Q194 156 237 190 Q198 217 157 191Z" />
+                <path d="M175 225 Q131 196 132 247 Q164 249 175 225Z" />
+              </g>
 
-              <p
-                class="mt-1 font-heading text-2xl font-semibold italic text-ivory"
+              <!-- Leaf veins -->
+              <g fill="none" stroke="#896432" stroke-width="0.7">
+                <path d="M32 48 91 20" />
+                <path d="M43 70 14 105" />
+                <path d="M65 94 143 67" />
+                <path d="M89 115 47 147" />
+                <path d="M113 137 190 120" />
+                <path d="M139 168 91 194" />
+                <path d="M157 191 224 190" />
+                <path d="M175 225 140 240" />
+              </g>
+            </g>
+          </defs>
+
+          <use href="#hero-botanical-branch" />
+        </svg>
+
+        <!-- Hero content -->
+        <div
+          class="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-6 py-8 md:grid-cols-2 lg:gap-20 lg:py-10"
+        >
+          <!-- Hero introduction -->
+          <div class="min-w-0 md:order-2">
+            <p
+              class="mb-3 font-heading text-2xl font-semibold italic text-gold-dark"
+            >
+              Hello, I'm
+            </p>
+
+            <h1
+              id="hero-heading"
+              class="font-heading text-4xl font-semibold leading-[1.05] text-forest sm:text-5xl lg:text-6xl xl:text-7xl"
+            >
+              Anudnya<br />
+              Kondhalkar
+            </h1>
+
+            <!-- Decorative gold line -->
+            <div class="my-6 h-0.5 w-16 bg-gold" aria-hidden="true"></div>
+
+            <p class="max-w-md text-xl font-bold leading-snug text-charcoal">
+              Communication Design &amp; Development Student
+            </p>
+
+            <p class="mt-4 max-w-lg leading-relaxed text-muted">
+              I design and build digital experiences that are beautiful, clear,
+              and made to work in the real world.
+            </p>
+
+            <!-- Call-to-action buttons -->
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a
+                href="resume.html"
+                class="inline-flex min-h-12 items-center justify-center rounded-full bg-forest px-7 py-3 font-semibold text-white transition-colors hover:bg-forest-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
               >
-                Meet Code
-              </p>
+                View Resume
+              </a>
+
+              <a
+                href="projects.html"
+                class="inline-flex min-h-12 items-center justify-center rounded-full border border-forest px-7 py-3 font-semibold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-dark motion-reduce:transition-none"
+              >
+                Explore My Work
+              </a>
             </div>
           </div>
 
-          <p
-            class="mt-5 text-xs font-bold uppercase leading-relaxed tracking-widest text-gold-dark"
-          >
-            Designer · Developer · Learner
-          </p>
+          <!-- Hero photograph -->
+          <div class="mx-auto w-full max-w-lg md:order-1">
+            <div class="relative pb-5 pr-5">
+              <!-- Offset gold frame -->
+              <div
+                class="absolute inset-0 left-5 top-5 border border-gold"
+                aria-hidden="true"
+              ></div>
+
+              <!-- Personal photograph -->
+              <img
+                src="images/anudnya-banner.png"
+                alt="Anudnya Kondhalkar standing in a sunlit field"
+                class="relative aspect-4/3 w-full object-cover"
+              />
+
+              <!-- Personal brand badge -->
+              <div
+                class="absolute right-0 bottom-8 bg-forest px-5 py-4 text-center shadow-lg sm:px-7"
+              >
+                <p
+                  class="text-xs font-bold uppercase tracking-widest text-gold-light"
+                >
+                  Where Pixels
+                </p>
+
+                <p
+                  class="mt-1 font-heading text-2xl font-semibold italic text-ivory"
+                >
+                  Meet Code
+                </p>
+              </div>
+            </div>
+
+            <p
+              class="mt-5 text-xs font-bold uppercase leading-relaxed tracking-widest text-gold-dark"
+            >
+              Designer · Developer · Learner
+            </p>
+          </div>
         </div>
       </section>
 

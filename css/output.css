@@ -250,14 +250,32 @@
   .top-8 {
     top: calc(var(--spacing) * 8);
   }
+  .-right-16 {
+    right: calc(var(--spacing) * -16);
+  }
+  .-right-20 {
+    right: calc(var(--spacing) * -20);
+  }
   .right-0 {
     right: 0px;
   }
   .-bottom-4 {
     bottom: calc(var(--spacing) * -4);
   }
+  .bottom-6 {
+    bottom: calc(var(--spacing) * 6);
+  }
   .bottom-8 {
     bottom: calc(var(--spacing) * 8);
+  }
+  .bottom-12 {
+    bottom: calc(var(--spacing) * 12);
+  }
+  .-left-16 {
+    left: calc(var(--spacing) * -16);
+  }
+  .-left-24 {
+    left: calc(var(--spacing) * -24);
   }
   .-left-\[27px\] {
     left: calc(27px * -1);
@@ -358,6 +376,9 @@
   .aspect-3\/4 {
     aspect-ratio: 3/4;
   }
+  .aspect-4\/3 {
+    aspect-ratio: 4/3;
+  }
   .aspect-\[4\/3\] {
     aspect-ratio: 4/3;
   }
@@ -440,8 +461,20 @@
   .w-16 {
     width: calc(var(--spacing) * 16);
   }
+  .w-24 {
+    width: calc(var(--spacing) * 24);
+  }
+  .w-28 {
+    width: calc(var(--spacing) * 28);
+  }
+  .w-40 {
+    width: calc(var(--spacing) * 40);
+  }
   .w-44 {
     width: calc(var(--spacing) * 44);
+  }
+  .w-48 {
+    width: calc(var(--spacing) * 48);
   }
   .w-\[55\%\] {
     width: 55%;
@@ -962,6 +995,15 @@
   .underline-offset-4 {
     text-underline-offset: 4px;
   }
+  .opacity-15 {
+    opacity: 15%;
+  }
+  .opacity-25 {
+    opacity: 25%;
+  }
+  .opacity-45 {
+    opacity: 45%;
+  }
   .opacity-60 {
     opacity: 60%;
   }
@@ -1417,8 +1459,17 @@
     }
   }
   @media (width >= 96rem) {
+    .\32 xl\:block {
+      display: block;
+    }
+    .\32 xl\:w-36 {
+      width: calc(var(--spacing) * 36);
+    }
     .\32 xl\:w-56 {
       width: calc(var(--spacing) * 56);
+    }
+    .\32 xl\:w-64 {
+      width: calc(var(--spacing) * 64);
     }
   }
 }
