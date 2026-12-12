@@ -271,6 +271,12 @@
   .bottom-12 {
     bottom: calc(var(--spacing) * 12);
   }
+  .-left-6 {
+    left: calc(var(--spacing) * -6);
+  }
+  .-left-6\.75 {
+    left: calc(var(--spacing) * -6.75);
+  }
   .-left-16 {
     left: calc(var(--spacing) * -16);
   }
@@ -1194,6 +1200,9 @@
     }
   }
   @media (width >= 40rem) {
+    .sm\:-left-9\.75 {
+      left: calc(var(--spacing) * -9.75);
+    }
     .sm\:-left-\[39px\] {
       left: calc(39px * -1);
     }
